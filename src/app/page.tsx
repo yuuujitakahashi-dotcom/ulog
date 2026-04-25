@@ -614,7 +614,7 @@ export default function HomePage() {
     setCatDropPreview(null); setColDropPreview(null); setCatDragActive(false); catDragKey.current = null;
   }
 
-  function onCatDropOnCol(e: React.DragEvent, col: 0|1|2, group: 'base'|'consumable') {
+  function onCatDropOnCol(e: React.DragEvent, col: 0|1|2|3, group: 'base'|'consumable') {
     e.preventDefault();
     const dragging = catDragKey.current; if (!dragging) return;
     const newCats = [...categories];
